@@ -1,0 +1,6 @@
+{
+  "name": "SABOR URBANO",
+  "description": "Restaurante de cocina fusión que mezcla técnicas europeas con ingredientes locales en el centro de la ciudad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
